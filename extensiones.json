@@ -1,0 +1,41 @@
+{
+  "Documentos": [
+    ".txt", ".doc", ".docx", ".pdf", ".odt", ".rtf", ".tex", ".wpd", ".pages",
+    ".xls", ".xlsx", ".csv", ".ods", ".xlsm",
+    ".ppt", ".pptx", ".odp", ".key"
+  ],
+  "Imagenes": [
+    ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".webp", ".ico",
+    ".tiff", ".tif", ".psd", ".ai", ".raw", ".heic"
+  ],
+  "Videos": [
+    ".mp4", ".avi", ".mov", ".mkv", ".flv", ".wmv", ".webm",
+    ".m4v", ".mpg", ".mpeg", ".3gp", ".m2v"
+  ],
+  "Musica": [
+    ".mp3", ".wav", ".flac", ".aac", ".ogg", ".wma", ".m4a",
+    ".aiff", ".ape", ".opus", ".mid", ".midi"
+  ],
+  "Comprimidos": [
+    ".zip", ".rar", ".7z", ".tar", ".gz", ".bz2", ".xz",
+    ".tar.gz", ".tgz", ".iso"
+  ],
+  "Programas": [
+    ".py", ".java", ".cpp", ".c", ".h", ".hpp",
+    ".js", ".ts", ".jsx", ".tsx", ".php",
+    ".html", ".htm", ".css", ".scss", ".sass",
+    ".sql", ".json", ".xml", ".yml", ".yaml",
+    ".sh", ".bat", ".ps1",
+    ".go", ".rs", ".swift", ".kt", ".rb", ".pl", ".r", ".m", ".cs", ".vb"
+  ],
+  "Ejecutables": [
+    ".exe", ".msi", ".apk", ".app", ".deb", ".rpm", ".dmg", ".pkg"
+  ],
+  "Fuentes": [
+    ".ttf", ".otf", ".woff", ".woff2", ".eot"
+  ],
+  "Libros": [
+    ".epub", ".mobi", ".azw", ".azw3", ".fb2", ".cbr", ".cbz"
+  ]
+}
+
